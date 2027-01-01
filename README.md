@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ayush Raj Srivastava</h1>
+<h1 align="center">Hi, I'm Ayush Raj Srivastava</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Developer+in+progress;Building+web+apps;Learning+DevOps+and+security" alt="Typing intro" />
