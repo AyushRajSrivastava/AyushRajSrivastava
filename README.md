@@ -1,17 +1,17 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ayush Raj Srivastava</h1>
 
-<!--
-**AyushRajSrivastava/AyushRajSrivastava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Developer+in+progress;Building+web+apps;Learning+DevOps+and+security" alt="Typing intro" />
+</p>
 
-Here are some ideas to get you started:
+### 🚀 About me
+- 🔭 Project: [GenGuard AI Video Generation](https://github.com/AyushRajSrivastava/GenGuard-Ai-Video-generation)
+- 🌱 Learning: Docker, CI/CD and application security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,postgres,redis,docker,githubactions,prometheus,grafana" alt="Tech icons" />
+</p>
+
+### 🐍 My contributions
 ![snake](https://raw.githubusercontent.com/AyushRajSrivastava/AyushRajSrivastava/output/snake.svg)
